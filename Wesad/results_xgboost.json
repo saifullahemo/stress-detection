@@ -1,0 +1,21 @@
+{
+  "model": "XGBoost",
+  "binary": {
+    "accuracy": 93.58,
+    "precision": 93.55,
+    "recall": 93.58,
+    "f1": 93.51,
+    "time_min": 5.6
+  },
+  "three_class": {
+    "accuracy": 86.01,
+    "precision": 85.25,
+    "recall": 86.01,
+    "f1": 85.37,
+    "time_min": 10.7
+  },
+  "vs_paper": {
+    "binary_improvement": 0.46,
+    "three_class_improvement": 5.67
+  }
+}

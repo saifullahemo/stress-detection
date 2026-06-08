@@ -1,0 +1,14 @@
+cat > .gitignore << 'EOF'
+# WESAD dataset — too large for GitHub
+WESAD/
+*.pkl
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Results (optional — keep if you want)
+# *.json
+# *.png
+EOF

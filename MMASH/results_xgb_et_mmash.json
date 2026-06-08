@@ -1,0 +1,30 @@
+{
+  "dataset": "MMASH",
+  "subjects": 22,
+  "dsi_median": 30.5,
+  "features": 51,
+  "signals_used": [
+    "RR_interval",
+    "ACC",
+    "HR"
+  ],
+  "signals_not_available": [
+    "EDA",
+    "BVP",
+    "TEMP"
+  ],
+  "XGBoost": {
+    "accuracy": 75.55,
+    "precision": 77.55,
+    "recall": 75.55,
+    "f1": 75.16,
+    "time_min": 9.2
+  },
+  "ExtraTrees": {
+    "accuracy": 58.37,
+    "precision": 58.93,
+    "recall": 58.37,
+    "f1": 57.92,
+    "time_min": 16.9
+  }
+}

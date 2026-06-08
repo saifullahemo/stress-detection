@@ -1,0 +1,24 @@
+{
+  "model": "1D-CNN",
+  "dataset": "MMASH",
+  "subjects": 22,
+  "device": "cpu",
+  "epochs": 60,
+  "batch_size": 32,
+  "lr": 0.001,
+  "dsi_median": 30.5,
+  "signals_used": [
+    "RR",
+    "ACC_X",
+    "ACC_Y",
+    "ACC_Z",
+    "HR"
+  ],
+  "binary": {
+    "accuracy": 58.29,
+    "precision": 59.1,
+    "recall": 58.29,
+    "f1": 57.6,
+    "time_min": 277.2
+  }
+}

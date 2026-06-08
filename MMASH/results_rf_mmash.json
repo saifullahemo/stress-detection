@@ -1,0 +1,29 @@
+{
+  "model": "RandomForest",
+  "dataset": "MMASH",
+  "subjects": 22,
+  "dsi_median": 30.5,
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt"
+  },
+  "signals_used": [
+    "RR_interval",
+    "ACC",
+    "HR"
+  ],
+  "signals_not_available": [
+    "EDA",
+    "BVP",
+    "TEMP"
+  ],
+  "binary": {
+    "accuracy": 78.43,
+    "precision": 79.18,
+    "recall": 78.43,
+    "f1": 78.32,
+    "time_min": 18.4
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "AffectiveROAD",
+  "task": "binary",
+  "threshold": 0.5,
+  "results": {
+    "RF": {
+      "accuracy": 81.05,
+      "f1": 76.51,
+      "time_min": 1.0
+    },
+    "AdaBoost": {
+      "accuracy": 77.25,
+      "f1": 76.62,
+      "time_min": 7.0
+    },
+    "XGBoost": {
+      "accuracy": 78.38,
+      "f1": 76.51,
+      "time_min": 0.2
+    }
+  }
+}

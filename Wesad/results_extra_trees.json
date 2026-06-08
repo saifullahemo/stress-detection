@@ -1,0 +1,21 @@
+{
+  "model": "Extra Trees",
+  "binary": {
+    "accuracy": 95.88,
+    "precision": 95.87,
+    "recall": 95.88,
+    "f1": 95.87,
+    "time_min": 4.6
+  },
+  "three_class": {
+    "accuracy": 87.55,
+    "precision": 87.65,
+    "recall": 87.55,
+    "f1": 86.01,
+    "time_min": 8.0
+  },
+  "vs_paper": {
+    "binary_improvement": 2.76,
+    "three_class_improvement": 7.21
+  }
+}

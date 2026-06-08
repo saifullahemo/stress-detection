@@ -1,0 +1,21 @@
+{
+  "model": "CatBoost",
+  "binary": {
+    "accuracy": 94.82,
+    "precision": 94.81,
+    "recall": 94.82,
+    "f1": 94.82,
+    "time_min": 3.7
+  },
+  "three_class": {
+    "accuracy": 89.56,
+    "precision": 89.39,
+    "recall": 89.56,
+    "f1": 89.45,
+    "time_min": 7.2
+  },
+  "vs_paper": {
+    "binary_improvement": 1.7,
+    "three_class_improvement": 9.22
+  }
+}

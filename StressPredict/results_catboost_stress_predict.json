@@ -1,0 +1,17 @@
+{
+  "model": "CatBoost",
+  "dataset": "Stress-Predict",
+  "subjects": 35,
+  "binary": {
+    "accuracy": 72.34,
+    "precision": 73.35,
+    "recall": 72.34,
+    "f1": 72.67,
+    "time_min": 0.3
+  },
+  "vs_wesad": {
+    "wesad": 94.82,
+    "sp": 72.34,
+    "diff": -22.48
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": "RandomForest",
+  "binary": {
+    "accuracy": 93.59,
+    "precision": 93.57,
+    "recall": 93.59,
+    "f1": 93.51,
+    "time_min": 26.4
+  },
+  "three_class": {
+    "accuracy": 86.66,
+    "precision": 86.09,
+    "recall": 86.66,
+    "f1": 85.98,
+    "time_min": 39.6
+  },
+  "vs_paper": {
+    "binary_improvement": 0.47,
+    "three_class_improvement": 6.32
+  }
+}

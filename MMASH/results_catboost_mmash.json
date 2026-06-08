@@ -1,0 +1,23 @@
+{
+  "model": "CatBoost",
+  "dataset": "MMASH",
+  "subjects": 22,
+  "dsi_median": 30.5,
+  "signals_used": [
+    "RR_interval",
+    "ACC",
+    "HR"
+  ],
+  "signals_not_available": [
+    "EDA",
+    "BVP",
+    "TEMP"
+  ],
+  "binary": {
+    "accuracy": 76.83,
+    "precision": 76.95,
+    "recall": 76.83,
+    "f1": 76.79,
+    "time_min": 8.7
+  }
+}

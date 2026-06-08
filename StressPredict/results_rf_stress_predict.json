@@ -1,0 +1,23 @@
+{
+  "model": "RandomForest",
+  "dataset": "Stress-Predict",
+  "subjects": 35,
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt"
+  },
+  "binary": {
+    "accuracy": 72.12,
+    "precision": 71.59,
+    "recall": 72.12,
+    "f1": 71.76,
+    "time_min": 0.7
+  },
+  "vs_wesad": {
+    "wesad": 94.82,
+    "sp": 72.12,
+    "diff": -22.7
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": "CNN",
+  "binary": {
+    "accuracy": 81.27,
+    "precision": 86.47,
+    "recall": 81.27,
+    "f1": 82.03,
+    "time_min": 1307.6
+  },
+  "three_class": {
+    "accuracy": 66.8,
+    "precision": 78.3,
+    "recall": 66.8,
+    "f1": 69.87,
+    "time_min": 1923.8
+  },
+  "vs_paper": {
+    "binary_improvement": -11.85,
+    "three_class_improvement": -13.54
+  }
+}
